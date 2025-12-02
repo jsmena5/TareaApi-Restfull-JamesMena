@@ -1,0 +1,6 @@
+com\espe\test\test\repositories\LibroInterface.class
+com\espe\test\test\modelsentities\Libro.class
+com\espe\test\test\services\LibroService.class
+com\espe\test\test\services\LibroServiceImpl.class
+com\espe\test\test\controllers\LibroController.class
+com\espe\test\test\TestApplication.class
